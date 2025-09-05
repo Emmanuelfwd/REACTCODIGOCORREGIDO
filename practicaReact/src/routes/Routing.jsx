@@ -18,6 +18,7 @@ const Routing = () => {
           element={
             <Registro setLogueado={setLogueado} setMensaje={setMensaje} mensaje={mensaje} />
           }
+          /*  */
         />
       </Routes>
     </Router>

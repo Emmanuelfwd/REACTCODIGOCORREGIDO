@@ -1,12 +1,10 @@
-import React from 'react'
-import FormRegister from '../components/FormRegister'
+import React from 'react';
+import FormRegister from '../components/FormRegister';
 
-function Registro() {
+function Registro({ setLogueado, setMensaje, mensaje }) {
   return (
-    <div>
-        <FormRegister />
-    </div>
-  )
+    <FormRegister setLogueado={setLogueado} setMensaje={setMensaje} mensaje={mensaje} />
+  );
 }
 
-export default Registro
+export default Registro;
